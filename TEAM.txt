@@ -1,0 +1,33 @@
+SUMIRAN: WHO OWNS WHAT
+
+Everyone works in their own folder. Each Swift file says its owner on line 4 ("Owner: …").
+
+jaaaapppp/
+  Features/TreeCourtyard/   SHIVANI    Home, the courtyard Rudraksha tree, tree growth, Developer mode
+      HomeView · BeadTreeFooter · CourtyardTreeScene · DevModeView · TiltReader · Models/TreeGrowth
+  Features/TapJaap/         HARSHITA   Tap Jaap: hanging mala, Lotus and Mandala styles, malas, haptics
+      JaapView · HangingMala · LotusPond · DiyaMandala · JaapCompletionView
+      MalaHaptics · Mala/(MalaBeadView, BeadPainting, MalaCollectionView) · Models/(MalaKind, HapticStrength, JaapStyle)
+  Features/AutoJaap/        NIKITA     Voice-only Auto Jaap, speech recognition, rhythm and word feedback
+      AutoJaapView · AutoJaapFeedback · Speech/(MantraSpeechCounter, SpeechSupport)
+  Features/Pustika/         DRASHYA    Mantra Pustika: writing names into the gods' pictures, the book
+      WritePustikaView · WritingViews · CalligraphyPicture · PictureBook · PustikaBookView · NotebookPaper
+      PothiCloth · BookFrame · LevelMeter · ChantCounting · Engine/ · Models/(MantraArt, PustikaPicture)
+
+  Shared/                   EVERYONE (agree before changing)
+      Models/    JaapStore (+Stats, +Dev), JaapSession, Mantra, JaapFeature
+      Theme/     JaapTheme colours, Gotu font (.font(.gotu(size)))
+      Audio/     AppSound (Sound switch), AmbientMusic (Music switch)
+      Components/ buttons, cards, Sound/Music switches, first-time guide, lotus shapes, diya icon and drawing
+      Profile/   ProfileView
+  App/                      EVERYONE   app entry, tabs, the Jaap tab chooser (JaapHubView), onboarding
+  Resources/                pictures (Assets.xcassets), Gotu font, background music
+
+WHERE FEATURES MEET (talk to the owner first)
+  - Pustika listens with Nikita's MantraSpeechCounter (Features/AutoJaap/Speech).
+  - Onboarding shows small demos of every feature (App/Onboarding/OnboardingDemos.swift).
+  - The Jaap tab (App/JaapHubView.swift) opens Tap Jaap, Auto Jaap and Pustika.
+  - Every feature saves its sessions through JaapStore (Shared/Models).
+
+It is all one app target, so there is no need for "public": every type can be used from any folder.
+Xcode picks up new files in these folders by itself (synchronised folder).

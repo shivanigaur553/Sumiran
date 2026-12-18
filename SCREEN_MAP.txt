@@ -1,0 +1,17 @@
+SUMIRAN: WHICH SCREEN IS WHERE   (owners: see TEAM.txt)
+
+Screen                      File (in jaaaapppp/)                                      Owner
+Splash, tabs                App/ContentView.swift, App/MainTabView.swift              everyone
+Onboarding                  App/Onboarding/OnboardingScreen.swift                     everyone
+Choose Practice Mode        App/JaapHubView.swift                                     everyone
+Home + courtyard tree       Features/TreeCourtyard/HomeView.swift                     Shivani
+  courtyard scene           Features/TreeCourtyard/CourtyardTreeScene.swift           Shivani
+  tree footer               Features/TreeCourtyard/BeadTreeFooter.swift               Shivani
+Developer mode              Features/TreeCourtyard/DevModeView.swift                  Shivani
+Tap Jaap (mala)             Features/TapJaap/JaapView.swift                           Harshita
+Your malas                  Features/TapJaap/Mala/MalaCollectionView.swift            Harshita
+Goal reached                Features/TapJaap/JaapCompletionView.swift                 Harshita
+Auto Jaap                   Features/AutoJaap/AutoJaapView.swift                      Nikita
+Write a Pustika page        Features/Pustika/WritePustikaView.swift                   Drashya
+Pustika book                Features/Pustika/PustikaBookView.swift                    Drashya
+Profile (Sound, Music)      Shared/Profile/ProfileView.swift                          everyone

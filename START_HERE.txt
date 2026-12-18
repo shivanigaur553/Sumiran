@@ -1,0 +1,19 @@
+SUMIRAN: COMPLETE XCODE PROJECT
+
+1. Unzip, then double-click  jaaaapppp.xcodeproj  (open it in Xcode 26).
+2. Select the jaaaapppp target > Signing & Capabilities > choose your Team (needed to run on a real iPhone).
+3. Product > Clean Build Folder, then run on an iPhone (best) or a simulator.
+4. SCREEN_MAP.txt shows where every screen is and how the folders fit together.
+
+HOW THE CODE IS ORGANISED (jaaaapppp folder)
+  Features/    one folder per feature and per teammate: TreeCourtyard (Shivani), TapJaap (Harshita),
+               AutoJaap (Nikita), Pustika (Drashya). Each holds that feature's screens, models and helpers.
+  Shared/      what every feature uses: JaapStore and saved sessions, mantras, theme and font, sound and
+               music, small shared views, Profile.
+  App/         the entry point, tabs, the Jaap tab chooser and onboarding.
+  Resources/   pictures, the Gotu font and the background music.
+  TEAM.txt shows who owns each folder and where features meet.
+
+If you copy files into your OWN project instead of using this one:
+  - delete the old .swift files and folders first (Screens/, Services/, Models/, Components/, Theme/ are gone),
+  - copy in App/, Features/, Shared/ and Resources/, keeping one copy of each file.
